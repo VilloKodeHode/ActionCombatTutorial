@@ -1,0 +1,394 @@
+[
+	{
+		"file": "C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\Source\\ActionCombatTutorial\\ActionCombatTutorial.Build.cs",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\.vscode\\compileCommands_Default\\ActionCombatTutorial.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\Source\\ActionCombatTutorial\\ActionCombatTutorial.cpp",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\.vscode\\compileCommands_Default\\ActionCombatTutorial.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\Source\\ActionCombatTutorial\\ActionCombatTutorial.h",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\.vscode\\compileCommands_Default\\ActionCombatTutorial.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\Source\\ActionCombatTutorial\\Private\\Animations\\BossAnimInstance.cpp",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\.vscode\\compileCommands_Default\\ActionCombatTutorial.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\Source\\ActionCombatTutorial\\Private\\Animations\\LookAtPlayerAnimNotifyState.cpp",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\.vscode\\compileCommands_Default\\ActionCombatTutorial.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\Source\\ActionCombatTutorial\\Private\\Animations\\PlayerAnimInstance.cpp",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\.vscode\\compileCommands_Default\\ActionCombatTutorial.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\Source\\ActionCombatTutorial\\Private\\Animations\\ToggleTraceNotifyState.cpp",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\.vscode\\compileCommands_Default\\ActionCombatTutorial.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\Source\\ActionCombatTutorial\\Private\\Characters\\AI\\BTT_ChargeAttack.cpp",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\.vscode\\compileCommands_Default\\ActionCombatTutorial.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\Source\\ActionCombatTutorial\\Private\\Characters\\AI\\BTT_RangeAttack.cpp",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\.vscode\\compileCommands_Default\\ActionCombatTutorial.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\Source\\ActionCombatTutorial\\Private\\Characters\\BossCharacter.cpp",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\.vscode\\compileCommands_Default\\ActionCombatTutorial.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\Source\\ActionCombatTutorial\\Private\\Characters\\EEnemyState.cpp",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\.vscode\\compileCommands_Default\\ActionCombatTutorial.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\Source\\ActionCombatTutorial\\Private\\Characters\\EStat.cpp",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\.vscode\\compileCommands_Default\\ActionCombatTutorial.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\Source\\ActionCombatTutorial\\Private\\Characters\\LookAtPlayerComponent.cpp",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\.vscode\\compileCommands_Default\\ActionCombatTutorial.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\Source\\ActionCombatTutorial\\Private\\Characters\\MainCharacter.cpp",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\.vscode\\compileCommands_Default\\ActionCombatTutorial.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\Source\\ActionCombatTutorial\\Private\\Characters\\PlayerActionsComponent.cpp",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\.vscode\\compileCommands_Default\\ActionCombatTutorial.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\Source\\ActionCombatTutorial\\Private\\Characters\\StatsComponent.cpp",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\.vscode\\compileCommands_Default\\ActionCombatTutorial.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\Source\\ActionCombatTutorial\\Private\\Combat\\BlockComponent.cpp",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\.vscode\\compileCommands_Default\\ActionCombatTutorial.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\Source\\ActionCombatTutorial\\Private\\Combat\\CombatComponent.cpp",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\.vscode\\compileCommands_Default\\ActionCombatTutorial.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\Source\\ActionCombatTutorial\\Private\\Combat\\EnemyProjectile.cpp",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\.vscode\\compileCommands_Default\\ActionCombatTutorial.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\Source\\ActionCombatTutorial\\Private\\Combat\\EnemyProjectileComponent.cpp",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\.vscode\\compileCommands_Default\\ActionCombatTutorial.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\Source\\ActionCombatTutorial\\Private\\Combat\\LockonComponent.cpp",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\.vscode\\compileCommands_Default\\ActionCombatTutorial.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\Source\\ActionCombatTutorial\\Private\\Combat\\TraceComponent.cpp",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\.vscode\\compileCommands_Default\\ActionCombatTutorial.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\Source\\ActionCombatTutorial\\Private\\Interfaces\\Enemy.cpp",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\.vscode\\compileCommands_Default\\ActionCombatTutorial.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\Source\\ActionCombatTutorial\\Private\\Interfaces\\Fighter.cpp",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\.vscode\\compileCommands_Default\\ActionCombatTutorial.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\Source\\ActionCombatTutorial\\Private\\Interfaces\\MainPlayer.cpp",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\.vscode\\compileCommands_Default\\ActionCombatTutorial.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\Source\\ActionCombatTutorial\\Private\\ThrowAway.cpp",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\.vscode\\compileCommands_Default\\ActionCombatTutorial.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\Source\\ActionCombatTutorial\\Public\\Animations\\BossAnimInstance.h",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\.vscode\\compileCommands_Default\\ActionCombatTutorial.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\Source\\ActionCombatTutorial\\Public\\Animations\\LookAtPlayerAnimNotifyState.h",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\.vscode\\compileCommands_Default\\ActionCombatTutorial.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\Source\\ActionCombatTutorial\\Public\\Animations\\PlayerAnimInstance.h",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\.vscode\\compileCommands_Default\\ActionCombatTutorial.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\Source\\ActionCombatTutorial\\Public\\Animations\\ToggleTraceNotifyState.h",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\.vscode\\compileCommands_Default\\ActionCombatTutorial.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\Source\\ActionCombatTutorial\\Public\\Characters\\AI\\BTT_ChargeAttack.h",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\.vscode\\compileCommands_Default\\ActionCombatTutorial.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\Source\\ActionCombatTutorial\\Public\\Characters\\AI\\BTT_RangeAttack.h",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\.vscode\\compileCommands_Default\\ActionCombatTutorial.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\Source\\ActionCombatTutorial\\Public\\Characters\\BossCharacter.h",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\.vscode\\compileCommands_Default\\ActionCombatTutorial.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\Source\\ActionCombatTutorial\\Public\\Characters\\EEnemyState.h",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\.vscode\\compileCommands_Default\\ActionCombatTutorial.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\Source\\ActionCombatTutorial\\Public\\Characters\\EStat.h",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\.vscode\\compileCommands_Default\\ActionCombatTutorial.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\Source\\ActionCombatTutorial\\Public\\Characters\\LookAtPlayerComponent.h",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\.vscode\\compileCommands_Default\\ActionCombatTutorial.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\Source\\ActionCombatTutorial\\Public\\Characters\\MainCharacter.h",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\.vscode\\compileCommands_Default\\ActionCombatTutorial.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\Source\\ActionCombatTutorial\\Public\\Characters\\PlayerActionsComponent.h",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\.vscode\\compileCommands_Default\\ActionCombatTutorial.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\Source\\ActionCombatTutorial\\Public\\Characters\\StatsComponent.h",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\.vscode\\compileCommands_Default\\ActionCombatTutorial.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\Source\\ActionCombatTutorial\\Public\\Combat\\BlockComponent.h",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\.vscode\\compileCommands_Default\\ActionCombatTutorial.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\Source\\ActionCombatTutorial\\Public\\Combat\\CombatComponent.h",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\.vscode\\compileCommands_Default\\ActionCombatTutorial.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\Source\\ActionCombatTutorial\\Public\\Combat\\EnemyProjectile.h",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\.vscode\\compileCommands_Default\\ActionCombatTutorial.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\Source\\ActionCombatTutorial\\Public\\Combat\\EnemyProjectileComponent.h",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\.vscode\\compileCommands_Default\\ActionCombatTutorial.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\Source\\ActionCombatTutorial\\Public\\Combat\\LockonComponent.h",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\.vscode\\compileCommands_Default\\ActionCombatTutorial.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\Source\\ActionCombatTutorial\\Public\\Combat\\TraceComponent.h",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\.vscode\\compileCommands_Default\\ActionCombatTutorial.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\Source\\ActionCombatTutorial\\Public\\Interfaces\\Enemy.h",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\.vscode\\compileCommands_Default\\ActionCombatTutorial.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\Source\\ActionCombatTutorial\\Public\\Interfaces\\Fighter.h",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\.vscode\\compileCommands_Default\\ActionCombatTutorial.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\Source\\ActionCombatTutorial\\Public\\Interfaces\\MainPlayer.h",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\.vscode\\compileCommands_Default\\ActionCombatTutorial.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\Source\\ActionCombatTutorial\\Public\\ThrowAway.h",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\.vscode\\compileCommands_Default\\ActionCombatTutorial.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source"
+	}
+]
