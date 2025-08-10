@@ -6,6 +6,7 @@
 #include "Kismet/KismetMathLibrary.h"
 #include "BehaviorTree/BlackboardComponent.h"
 #include "Characters/EEnemyState.h"
+#include "Interfaces/Fighter.h"
 
 EBTNodeResult::Type UBTT_RangeAttack::ExecuteTask(UBehaviorTreeComponent &OwnerComp, uint8 *NodeMemory)
 {
@@ -20,6 +21,20 @@ EBTNodeResult::Type UBTT_RangeAttack::ExecuteTask(UBehaviorTreeComponent &OwnerC
         return EBTNodeResult::Failed;
     }
 
+    float Distance{OwnerComp.GetBlackboardComponent()->GetValueAsFloat(TEXT("Distance"))};
+
+    IFighter *FighterRef{
+        Cast<IFighter>(CharacterRef)};
+
+    if (Distance < FighterRef->GetMeleeRange())
+    {
+        OwnerComp.GetBlackboardComponent()->SetValueAsEnum(TEXT("CurrentState"), EEnemyState::Melee);
+
+        AbortTask(OwnerComp, NodeMemory);
+
+        return EBTNodeResult::Aborted;
+    }
+
     CharacterRef->PlayAnimMontage(AnimMontage);
 
     double RandomValue{UKismetMathLibrary::RandomFloat()};
@@ -28,15 +43,12 @@ EBTNodeResult::Type UBTT_RangeAttack::ExecuteTask(UBehaviorTreeComponent &OwnerC
     {
         Threshold = 0.9;
         OwnerComp.GetBlackboardComponent()
-            ->SetValueAsEnum(TEXT("CurrentState"),
-            EEnemyState::Charge);
+            ->SetValueAsEnum(TEXT("CurrentState"), EEnemyState::Charge);
     }
     else
     {
         Threshold -= 0.1;
     };
-
-    // UE_LOG(LogTemp, Warning, TEXT("Range attack task executed"));
 
     return EBTNodeResult::Succeeded;
 }

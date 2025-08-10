@@ -4,6 +4,7 @@
 
 #include "CoreMinimal.h"
 #include "Components/ActorComponent.h"
+#include "Combat/FTraceSockets.h"
 #include "TraceComponent.generated.h"
 
 UCLASS(ClassGroup = (Custom), meta = (BlueprintSpawnableComponent))
@@ -13,19 +14,13 @@ class ACTIONCOMBATTUTORIAL_API UTraceComponent : public UActorComponent
 
 	USkeletalMeshComponent *SkeletalComp;
 
-	UPROPERTY(EditAnywhere, Category = "Trace")
-	FName Start; // Start bone name (start trace from this bone)
+	UPROPERTY(EditAnywhere, Category = "Sockets")
+	TArray<FTraceSockets> Sockets;
 
-	UPROPERTY(EditAnywhere, Category = "Trace")
-	FName End; // End bone name (end trace at this bone)
-
-	UPROPERTY(EditAnywhere, Category = "Trace")
-	FName Rotation; // Bone name to use for rotation (if not set, will use the start bone's rotation)
-
-	UPROPERTY(EditAnywhere, Category = "Trace")
+	UPROPERTY(EditAnywhere, Category = "Weapon Collision")
 	double BoxCollisionLength{30.0};
 
-	UPROPERTY(EditAnywhere, Category = "Trace")
+	UPROPERTY(EditAnywhere, Category = "Debug")
 	bool bDebugMode{false};
 
 	TArray<AActor*> TargetsToIgnore;
@@ -34,7 +29,7 @@ public:
 	// Sets default values for this component's properties
 	UTraceComponent();
 
-	UPROPERTY(VisibleAnywhere, Category = "Combat")
+	UPROPERTY(VisibleAnywhere, Category = "Debug")
 	bool bIsAttacking{false};
 
 protected:

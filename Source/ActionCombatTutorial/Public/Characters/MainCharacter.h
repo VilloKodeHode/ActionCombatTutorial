@@ -17,22 +17,24 @@ public:
 	// Sets default values for this character's properties
 	AMainCharacter();
 
-	UPROPERTY(BlueprintReadWrite, EditAnywhere, Category = "Stats")
+	// UPROPERTY(BlueprintReadWrite, EditAnywhere, Category = "Stats")
+	UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category="Components", meta=(AllowPrivateAccess="true"))
 	class UStatsComponent* StatsComp;
 
-	UPROPERTY(BlueprintReadWrite, EditAnywhere, Category = "Stats")
+
+UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category="Components", meta=(AllowPrivateAccess="true"))
 	class ULockonComponent* LockonComp;
 
-	UPROPERTY(BlueprintReadWrite, EditAnywhere, Category = "Stats")
+UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category="Components", meta=(AllowPrivateAccess="true"))
 	class UTraceComponent* TraceComp;
 
-	UPROPERTY(BlueprintReadWrite, EditAnywhere, Category = "Stats")
+UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category="Components", meta=(AllowPrivateAccess="true"))
 	class UCombatComponent* CombatComp;
 
-	UPROPERTY(BlueprintReadWrite, EditAnywhere, Category = "Stats")
+UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category="Components", meta=(AllowPrivateAccess="true"))
 	class UBlockComponent* BlockComp;
 
-	UPROPERTY(BlueprintReadWrite, EditAnywhere, Category = "Stats")
+UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category="Components", meta=(AllowPrivateAccess="true"))
 	class UPlayerActionsComponent* PlayerActionsComp;
 
 protected:

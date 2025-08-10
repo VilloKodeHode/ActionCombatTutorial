@@ -14,4 +14,5 @@ Stamina UMETA(DisplayName ="Stamina"),
 MaxStamina UMETA(DisplayName ="Max Stamina"),
 Strength UMETA(DisplayName ="Strength"),
 Defense UMETA(DisplayName ="Defense"),
+MeleeRange UMETA(DisplayName ="Melee Range")
 };

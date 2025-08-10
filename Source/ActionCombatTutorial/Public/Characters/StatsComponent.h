@@ -7,13 +7,29 @@
 #include "Characters/EStat.h"
 #include "StatsComponent.generated.h"
 
+DECLARE_DYNAMIC_MULTICAST_SPARSE_DELEGATE_OneParam(
+	FOnHealthPercentUpdateSignature,
+	UStatsComponent,
+	OnHealthPercentUpdateDelegate,
+	float,
+	Percentage
+);
+
+DECLARE_DYNAMIC_MULTICAST_SPARSE_DELEGATE_OneParam(
+	FOnStaminaPercentUpdateSignature,
+	UStatsComponent,
+	OnStaminaPercentUpdateDelegate,
+	float,
+	Percentage
+);
+
 UCLASS(ClassGroup = (Custom), meta = (BlueprintSpawnableComponent))
 class ACTIONCOMBATTUTORIAL_API UStatsComponent : public UActorComponent
 {
 	GENERATED_BODY()
 
 	UPROPERTY(EditAnywhere, Category = "Stats")
-	double StaminaRegenRate{10.0};
+	float StaminaRegenRate{10.0f};
 
 	UPROPERTY(VisibleAnywhere, Category = "Stats")
 	bool bCanRegenStamina{true};
@@ -28,6 +44,11 @@ public :
 	UPROPERTY(EditAnywhere, Category = "Stats")
 	TMap<TEnumAsByte<EStat>, float> Stats;
 
+	UPROPERTY(BlueprintAssignable)
+	FOnHealthPercentUpdateSignature OnHealthPercentUpdateDelegate;
+
+	UPROPERTY(BlueprintAssignable)
+	FOnStaminaPercentUpdateSignature OnStaminaPercentUpdateDelegate;
 protected:
 	// Called when the game starts
 	virtual void BeginPlay() override;
@@ -47,4 +68,7 @@ public:
 
 	UFUNCTION(BlueprintCallable, Category = "Stats")
 	void EnableStaminaRegen();
+
+	UFUNCTION(BlueprintPure, Category = "Stats")
+	float GetStatPercentage(EStat Current, EStat Max);
 };

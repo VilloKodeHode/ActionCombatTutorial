@@ -18,8 +18,12 @@ class ACTIONCOMBATTUTORIAL_API UBossAnimInstance : public UAnimInstance
 	UPROPERTY(BlueprintReadWrite, EditAnywhere, Category = "Animation")
 	float CurrentSpeed{0.0f};
 
+	UFUNCTION(BlueprintCallable, Category = "Animation")
+	void UpdateSpeed();
+
 	public:
 	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "Charging Animation")
 	bool bIsCharging{false};
 	
 };
+

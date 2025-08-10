@@ -29,66 +29,68 @@ void UTraceComponent::TickComponent(float DeltaTime, ELevelTick TickType, FActor
 {
 	Super::TickComponent(DeltaTime, TickType, ThisTickFunction);
 
-	if (!bIsAttacking) return;
+	if (!bIsAttacking)
+		return;
 
-	FVector StartSocketLocation{SkeletalComp->GetSocketLocation(Start)};
-	FVector EndSocketLocation{SkeletalComp->GetSocketLocation(End)};
-	FQuat ShapeRotation{SkeletalComp->GetSocketQuaternion(Rotation)};
+	TArray<FHitResult> AllResults;
 
-	TArray<FHitResult> OutResults;
-	double WeaponDistance{FVector::Distance(StartSocketLocation, EndSocketLocation)};
-	FVector BoxHalfExtent{BoxCollisionLength, BoxCollisionLength, WeaponDistance};
-
-	BoxHalfExtent /= 2;
-
-	FVector Midpoint = (StartSocketLocation + EndSocketLocation) / 2; // Use this if doing the improved trace
-
-	FCollisionShape Box{FCollisionShape::MakeBox(BoxHalfExtent)};
-
-	FCollisionQueryParams IgnoreParams{
-		FName{TEXT("Ignore Params")},
-		false,
-		GetOwner()};
-
-	bool bHasFoundTargets{GetWorld()->SweepMultiByChannel(
-		OutResults,
-		// StartSocketLocation, // Remove if using Midpoint
-		// EndSocketLocation, // Remove if using Midpoint
-		Midpoint, // Use this if doing the improved trace
-		Midpoint, // Use this if doing the improved trace
-		ShapeRotation,
-		ECollisionChannel::ECC_GameTraceChannel1,
-		Box,
-		IgnoreParams)};
-
-	if (bDebugMode)
+	for (const FTraceSockets Socket : Sockets)
 	{
-		FVector CenterPoint{
-			UKismetMathLibrary::VLerp(
-				StartSocketLocation,
-				EndSocketLocation,
-				0.5f)};
+		FVector StartSocketLocation{SkeletalComp->GetSocketLocation(Socket.Start)};
+		FVector EndSocketLocation{SkeletalComp->GetSocketLocation(Socket.End)};
+		FQuat ShapeRotation{SkeletalComp->GetSocketQuaternion(Socket.Rotation)};
 
-		UKismetSystemLibrary::DrawDebugBox(
-			GetWorld(),
-			CenterPoint,
-			Box.GetExtent(),
-			bHasFoundTargets ? FLinearColor::Green : FLinearColor::Red,
-			ShapeRotation.Rotator(),
-			1.0f,
-			2.0f);
+		TArray<FHitResult> OutResults;
+		double WeaponDistance{FVector::Distance(StartSocketLocation, EndSocketLocation)};
+		FVector BoxHalfExtent{BoxCollisionLength, BoxCollisionLength, WeaponDistance};
+
+		BoxHalfExtent /= 2;
+
+		FVector Midpoint = (StartSocketLocation + EndSocketLocation) / 2; // Use this if doing the improved trace
+
+		FCollisionShape Box{FCollisionShape::MakeBox(BoxHalfExtent)};
+
+		FCollisionQueryParams IgnoreParams{
+			FName{TEXT("Ignore Params")},
+			false,
+			GetOwner()};
+
+		bool bHasFoundTargets{GetWorld()->SweepMultiByChannel(
+			OutResults,
+			// StartSocketLocation, // Remove if using Midpoint
+			// EndSocketLocation, // Remove if using Midpoint
+			Midpoint, // Use this if doing the improved trace
+			Midpoint, // Use this if doing the improved trace
+			ShapeRotation,
+			ECollisionChannel::ECC_GameTraceChannel1,
+			Box,
+			IgnoreParams)};
+
+		for (FHitResult Hit : OutResults)
+		{
+			AllResults.Add(Hit);
+		}
+
+		if (bDebugMode)
+		{
+			FVector CenterPoint{
+				UKismetMathLibrary::VLerp(
+					StartSocketLocation,
+					EndSocketLocation,
+					0.5f)};
+
+			UKismetSystemLibrary::DrawDebugBox(
+				GetWorld(),
+				CenterPoint,
+				Box.GetExtent(),
+				bHasFoundTargets ? FLinearColor::Green : FLinearColor::Red,
+				ShapeRotation.Rotator(),
+				1.0f,
+				2.0f);
+		}
 	}
-	// 	DrawDebugBox(
-	// 		GetWorld(),
-	// 		Midpoint,
-	// 		BoxHalfExtent,
-	// 		ShapeRotation,
-	// 		bHasFoundTargets ? FColor::Green : FColor::Red,
-	// 		false,
-	// 		1.0f);
-	// }
 
-	if (OutResults.Num() == 0)
+	if (AllResults.Num() == 0)
 		return;
 
 	float CharacterDamage{0.0f};
@@ -102,7 +104,7 @@ void UTraceComponent::TickComponent(float DeltaTime, ELevelTick TickType, FActor
 
 	FDamageEvent TargetAttackedEvent;
 
-	for (const FHitResult &Hit : OutResults)
+	for (const FHitResult &Hit : AllResults)
 	{
 		AActor *TargetActor{Hit.GetActor()};
 
@@ -115,8 +117,7 @@ void UTraceComponent::TickComponent(float DeltaTime, ELevelTick TickType, FActor
 			CharacterDamage,
 			TargetAttackedEvent,
 			GetOwner()->GetInstigatorController(),
-			GetOwner()
-		);
+			GetOwner());
 
 		TargetsToIgnore.AddUnique(TargetActor);
 	}

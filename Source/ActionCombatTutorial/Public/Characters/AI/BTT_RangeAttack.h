@@ -20,7 +20,6 @@ class ACTIONCOMBATTUTORIAL_API UBTT_RangeAttack : public UBTTaskNode
 	double Threshold{0.9};
 
 
-
 public:
 	virtual EBTNodeResult::Type ExecuteTask(
 		UBehaviorTreeComponent &OwnerComp,

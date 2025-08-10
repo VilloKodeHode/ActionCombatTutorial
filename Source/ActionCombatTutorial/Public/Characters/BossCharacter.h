@@ -6,10 +6,11 @@
 #include "GameFramework/Character.h"
 #include "Interfaces/Enemy.h"
 #include "Characters/EEnemyState.h"
+#include "Interfaces/Fighter.h"
 #include "BossCharacter.generated.h"
 
 UCLASS()
-class ACTIONCOMBATTUTORIAL_API ABossCharacter : public ACharacter, public IEnemy
+class ACTIONCOMBATTUTORIAL_API ABossCharacter : public ACharacter, public IEnemy, public IFighter
 {
 	GENERATED_BODY()
 
@@ -24,6 +25,9 @@ public:
 
 	UPROPERTY(BlueprintReadWrite, EditAnywhere, Category = "Stats")
 	class UStatsComponent* StatsComp;
+
+	UPROPERTY(BlueprintReadWrite, EditAnywhere, Category = "Combat")
+	class UCombatComponent* CombatComp;
 protected:
 	// Called when the game starts or when spawned
 	virtual void BeginPlay() override;
@@ -37,4 +41,15 @@ public:
 
 	UFUNCTION(BlueprintCallable, Category = "Enemy")
 	void DetectPawn(APawn* DetectedPawn, APawn* PawnToDetect);
+
+	virtual float GetDamage() override;
+
+	virtual void Attack() override;
+
+	virtual float GetAnimDuration() override;
+
+	virtual float GetMeleeRange() override;
 };
+
+
+

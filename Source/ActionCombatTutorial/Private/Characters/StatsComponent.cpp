@@ -38,6 +38,9 @@ void UStatsComponent::ReduceHealth(float Amount)
 		Stats[EStat::Health],
 		0,
 		Stats[EStat::MaxHealth]);
+
+	OnHealthPercentUpdateDelegate.Broadcast(
+		GetStatPercentage(EStat::Health, EStat::MaxHealth));
 }
 
 void UStatsComponent::ReduceStamina(float Amount)
@@ -54,15 +57,15 @@ void UStatsComponent::ReduceStamina(float Amount)
 		0,
 		100,
 		TEXT("EnableStaminaRegen"),
-		this
-	};
+		this};
 
 	UKismetSystemLibrary::RetriggerableDelay(
 		GetWorld(),
 		StaminaDelayDuration,
-		FunctionInfo
-	);
+		FunctionInfo);
 
+	OnStaminaPercentUpdateDelegate.Broadcast(
+		GetStatPercentage(EStat::Stamina, EStat::MaxStamina));
 }
 
 void UStatsComponent::RegenStamina()
@@ -75,9 +78,17 @@ void UStatsComponent::RegenStamina()
 		Stats[EStat::MaxStamina],
 		GetWorld()->DeltaTimeSeconds,
 		StaminaRegenRate);
+
+	OnStaminaPercentUpdateDelegate.Broadcast(
+		GetStatPercentage(EStat::Stamina, EStat::MaxStamina));
 }
 
 void UStatsComponent::EnableStaminaRegen()
 {
 	bCanRegenStamina = true;
+}
+
+float UStatsComponent::GetStatPercentage(EStat Current, EStat Max)
+{
+	return Stats[Current] / Stats[Max];
 }

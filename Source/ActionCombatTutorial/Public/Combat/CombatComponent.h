@@ -40,6 +40,8 @@ public:
 	UPROPERTY(BlueprintAssignable, Category = "Combat")
 	FOnAttackPerformedSignature OnAttackPerformedDelegate;
 
+	float AnimDuration;
+
 protected:
 	// Called when the game starts
 	virtual void BeginPlay() override;
@@ -53,4 +55,8 @@ public:
 
 	UFUNCTION(BlueprintCallable, Category = "Combat")
 	void HandleResetAttack();
+
+	void RandomAttack();
 };
+
+

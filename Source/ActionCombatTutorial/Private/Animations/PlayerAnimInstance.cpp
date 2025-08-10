@@ -1,6 +1,7 @@
 // Fill out your copyright notice in the Description page of Project Settings.
 
 #include "Animations/PlayerAnimInstance.h"
+#include "KismetAnimationLibrary.h"
 
 void UPlayerAnimInstance::UpdateSpeed()
 {
@@ -23,17 +24,10 @@ void UPlayerAnimInstance::UpdateDirection()
 {
     APawn *PawnRef{TryGetPawnOwner()};
 
-    if (!IsValid(PawnRef))
-    {
+    if (!IsValid(PawnRef) || !bIsInCombat)
         return;
-    }
 
-    if (!bIsInCombat)
-    {
-        return;
-    }
-
-    CurrentDirection = CalculateDirection(
+    CurrentDirection = UKismetAnimationLibrary::CalculateDirection(
         PawnRef->GetVelocity(),
         PawnRef->GetActorRotation());
 }

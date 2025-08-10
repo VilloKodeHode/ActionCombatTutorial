@@ -56,7 +56,23 @@
 		"directory": "C:\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source"
 	},
 	{
+		"file": "C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\Source\\ActionCombatTutorial\\Private\\Characters\\AI\\BTS_PlayerDistance.cpp",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\.vscode\\compileCommands_Default\\ActionCombatTutorial.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source"
+	},
+	{
 		"file": "C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\Source\\ActionCombatTutorial\\Private\\Characters\\AI\\BTT_ChargeAttack.cpp",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\.vscode\\compileCommands_Default\\ActionCombatTutorial.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\Source\\ActionCombatTutorial\\Private\\Characters\\AI\\BTT_MeleeAttack.cpp",
 		"arguments": [
 			"C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
 			"@C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\.vscode\\compileCommands_Default\\ActionCombatTutorial.1.rsp"
@@ -160,6 +176,14 @@
 		"directory": "C:\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source"
 	},
 	{
+		"file": "C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\Source\\ActionCombatTutorial\\Private\\Combat\\FTraceSockets.cpp",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\.vscode\\compileCommands_Default\\ActionCombatTutorial.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source"
+	},
+	{
 		"file": "C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\Source\\ActionCombatTutorial\\Private\\Combat\\LockonComponent.cpp",
 		"arguments": [
 			"C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
@@ -240,7 +264,23 @@
 		"directory": "C:\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source"
 	},
 	{
+		"file": "C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\Source\\ActionCombatTutorial\\Public\\Characters\\AI\\BTS_PlayerDistance.h",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\.vscode\\compileCommands_Default\\ActionCombatTutorial.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source"
+	},
+	{
 		"file": "C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\Source\\ActionCombatTutorial\\Public\\Characters\\AI\\BTT_ChargeAttack.h",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\.vscode\\compileCommands_Default\\ActionCombatTutorial.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\Source\\ActionCombatTutorial\\Public\\Characters\\AI\\BTT_MeleeAttack.h",
 		"arguments": [
 			"C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
 			"@C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\.vscode\\compileCommands_Default\\ActionCombatTutorial.1.rsp"
@@ -337,6 +377,14 @@
 	},
 	{
 		"file": "C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\Source\\ActionCombatTutorial\\Public\\Combat\\EnemyProjectileComponent.h",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\.vscode\\compileCommands_Default\\ActionCombatTutorial.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\Source\\ActionCombatTutorial\\Public\\Combat\\FTraceSockets.h",
 		"arguments": [
 			"C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
 			"@C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\.vscode\\compileCommands_Default\\ActionCombatTutorial.1.rsp"

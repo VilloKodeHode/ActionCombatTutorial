@@ -68,3 +68,12 @@ void UCombatComponent::HandleResetAttack()
 {
 	bCanAttack = true;
 }
+
+void UCombatComponent::RandomAttack()
+{
+	int RandomIndex{FMath::RandRange(
+		0, AttackAnimations.Num() - 1)};
+
+	AnimDuration = CharacterRef->PlayAnimMontage(
+		AttackAnimations[RandomIndex]);
+}
