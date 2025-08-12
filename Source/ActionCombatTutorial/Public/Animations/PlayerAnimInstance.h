@@ -26,10 +26,13 @@ protected:
 	UPROPERTY(BlueprintReadWrite, EditAnywhere, Category = "Animation")
 	float CurrentDirection{0.0f};
 
-	public:
+public:
 	UFUNCTION(BlueprintCallable, Category = "Animation")
-	void HandleUpdatedTarget(AActor* NewTargetActorRef);
+	void HandleUpdatedTarget(AActor *NewTargetActorRef);
 
 	UFUNCTION(BlueprintCallable, Category = "Animation")
 	void UpdateDirection();
+
+	UPROPERTY(BlueprintReadWrite, EditAnywhere, Category = "Animation")
+	bool bIsBlocking{false};
 };

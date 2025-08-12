@@ -16,4 +16,5 @@ enum EEnemyState
 	Chasing UMETA(DisplayName = "Chasing"),
 	Attacking UMETA(DisplayName = "Attacking"),
 	Stunned UMETA(DisplayName = "Stunned"),
+	GameOver UMETA(DisplayName = "Game Over")
 };

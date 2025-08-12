@@ -1,25 +1,20 @@
 {
-    "configurations": [
-        {
-            "name": "ActionCombatTutorialEditor Editor Win64 Development (ActionCombatTutorial)",
-            "compilerPath": "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
-            "cStandard": "c17",
-            "cppStandard": "c++20",
-            "intelliSenseMode": "msvc-x64",
-            "compileCommands": [
-                "C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\.vscode\\compileCommands_ActionCombatTutorial.json"
-            ]
-        },
-        {
-            "name": "Win32",
-            "compilerPath": "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
-            "cStandard": "c17",
-            "cppStandard": "c++20",
-            "intelliSenseMode": "msvc-x64",
-            "compileCommands": [
-                "C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\.vscode\\compileCommands_Default.json"
-            ]
-        }
-    ],
-    "version": 4
+	"configurations": [
+		{
+			"name": "ActionCombatTutorialEditor Editor Win64 Development (ActionCombatTutorial)",
+			"compilerPath": "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"cStandard": "c17",
+			"cppStandard": "c++20",
+			"intelliSenseMode": "msvc-x64",
+			"compileCommands": "C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\.vscode\\compileCommands_ActionCombatTutorial.json"
+		},
+		{
+			"name": "Win32",
+			"compilerPath": "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"cStandard": "c17",
+			"cppStandard": "c++20",
+			"intelliSenseMode": "msvc-x64",
+			"compileCommands": "C:\\Game Development\\Unreal Engine\\ActionCombatTutorial\\.vscode\\compileCommands_Default.json"
+		}
+	]
 }

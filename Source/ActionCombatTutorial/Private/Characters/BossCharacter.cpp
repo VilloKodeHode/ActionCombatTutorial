@@ -5,6 +5,10 @@
 #include "AIController.h"
 #include "BehaviorTree/BlackboardComponent.h"
 #include "Combat/CombatComponent.h"
+#include "Characters/MainCharacter.h"
+#include "BrainComponent.h"
+#include "Components/CapsuleComponent.h"
+#include "Interfaces/MainPlayer.h"
 
 // Sets default values
 ABossCharacter::ABossCharacter()
@@ -23,11 +27,16 @@ void ABossCharacter::BeginPlay()
 {
 	Super::BeginPlay();
 
-	BlackboardComp = GetController<AAIController>()->GetBlackboardComponent();
+	ControllerRef = GetController<AAIController>();
+
+	BlackboardComp = ControllerRef->GetBlackboardComponent();
 
 	BlackboardComp->SetValueAsEnum(
 		TEXT("CurrentState"),
 		static_cast<uint8>(InitialState));
+
+	GetWorld()->GetFirstPlayerController()->GetPawn<AMainCharacter>()->StatsComp->OnZeroHealthDelegate.AddDynamic(
+		this, &ABossCharacter::HandlePlayerDeath);
 }
 
 // Called every frame
@@ -37,15 +46,16 @@ void ABossCharacter::Tick(float DeltaTime)
 }
 
 // Called to bind functionality to input
-void ABossCharacter::SetupPlayerInputComponent(UInputComponent *PlayerInputComponent)
+void ABossCharacter::SetupPlayerInputComponent(UInputComponent* PlayerInputComponent)
 {
 	Super::SetupPlayerInputComponent(PlayerInputComponent);
 }
 
-void ABossCharacter::DetectPawn(APawn *DetectedPawn, APawn *PawnToDetect)
+void ABossCharacter::DetectPawn(APawn* DetectedPawn, APawn* PawnToDetect)
 {
 	EEnemyState CurrentState{
-		static_cast<EEnemyState>(BlackboardComp->GetValueAsEnum(TEXT("CurrentState")))};
+		static_cast<EEnemyState>(BlackboardComp->GetValueAsEnum(TEXT("CurrentState")))
+	};
 
 	if (DetectedPawn != PawnToDetect || CurrentState != EEnemyState::Idle)
 		return;
@@ -75,4 +85,44 @@ float ABossCharacter::GetAnimDuration()
 float ABossCharacter::GetMeleeRange()
 {
 	return StatsComp->Stats[EStat::MeleeRange];
+}
+
+void ABossCharacter::HandlePlayerDeath()
+{
+	ControllerRef->GetBlackboardComponent()->SetValueAsEnum(
+		TEXT("CurrentState"), EEnemyState::GameOver);
+}
+
+void ABossCharacter::HandleDeath()
+{
+	float Duration{PlayAnimMontage(DeathAnim)};
+
+	ControllerRef->GetBrainComponent()
+	             ->StopLogic("defeated");
+
+	FindComponentByClass<UCapsuleComponent>()
+		->SetCollisionEnabled(ECollisionEnabled::NoCollision);
+
+	FTimerHandle DestroyTimerHandle;
+
+	GetWorld()->GetTimerManager().SetTimer(
+		DestroyTimerHandle,
+		this,
+		&ABossCharacter::FinishDeathAnim,
+		Duration,
+		false);
+
+	IMainPlayer* PlayerRef{
+		GetWorld()->GetFirstPlayerController()->GetPawn<IMainPlayer>()
+	};
+
+	if (!PlayerRef)
+		return;
+
+	PlayerRef->EndLockonWithActor(this);
+}
+
+void ABossCharacter::FinishDeathAnim()
+{
+	Destroy();
 }

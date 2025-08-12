@@ -3,6 +3,7 @@
 #include "Characters/StatsComponent.h"
 #include "Kismet/KismetMathLibrary.h"
 #include "Kismet/KismetSystemLibrary.h"
+#include "InterFaces/Fighter.h"
 
 // Sets default values for this component's properties
 UStatsComponent::UStatsComponent()
@@ -21,16 +22,21 @@ void UStatsComponent::BeginPlay()
 }
 
 // Called every frame
-void UStatsComponent::TickComponent(float DeltaTime, ELevelTick TickType, FActorComponentTickFunction *ThisTickFunction)
+void UStatsComponent::TickComponent(float DeltaTime, ELevelTick TickType, FActorComponentTickFunction* ThisTickFunction)
 {
 	Super::TickComponent(DeltaTime, TickType, ThisTickFunction);
 
 	// ...
 }
 
-void UStatsComponent::ReduceHealth(float Amount)
+void UStatsComponent::ReduceHealth(float Amount, AActor* Opponent)
 {
 	if (Stats[EStat::Health] <= 0)
+		return;
+
+	IFighter* FighterRef{GetOwner<IFighter>()};
+
+	if (!FighterRef->CanTakeDamage(Opponent))
 		return;
 
 	Stats[EStat::Health] -= Amount;
@@ -41,6 +47,11 @@ void UStatsComponent::ReduceHealth(float Amount)
 
 	OnHealthPercentUpdateDelegate.Broadcast(
 		GetStatPercentage(EStat::Health, EStat::MaxHealth));
+
+	if (Stats[EStat::Health] <= 0)
+	{
+		OnZeroHealthDelegate.Broadcast();
+	};
 }
 
 void UStatsComponent::ReduceStamina(float Amount)
@@ -57,7 +68,8 @@ void UStatsComponent::ReduceStamina(float Amount)
 		0,
 		100,
 		TEXT("EnableStaminaRegen"),
-		this};
+		this
+	};
 
 	UKismetSystemLibrary::RetriggerableDelay(
 		GetWorld(),

@@ -23,6 +23,12 @@ DECLARE_DYNAMIC_MULTICAST_SPARSE_DELEGATE_OneParam(
 	Percentage
 );
 
+DECLARE_DYNAMIC_MULTICAST_SPARSE_DELEGATE(
+FOnZeroHealthSignature,
+UStatsComponent,
+OnZeroHealthDelegate
+);
+
 UCLASS(ClassGroup = (Custom), meta = (BlueprintSpawnableComponent))
 class ACTIONCOMBATTUTORIAL_API UStatsComponent : public UActorComponent
 {
@@ -49,6 +55,9 @@ public :
 
 	UPROPERTY(BlueprintAssignable)
 	FOnStaminaPercentUpdateSignature OnStaminaPercentUpdateDelegate;
+
+	UPROPERTY(BlueprintAssignable)
+	FOnZeroHealthSignature OnZeroHealthDelegate;
 protected:
 	// Called when the game starts
 	virtual void BeginPlay() override;
@@ -58,7 +67,7 @@ public:
 	virtual void TickComponent(float DeltaTime, ELevelTick TickType, FActorComponentTickFunction *ThisTickFunction) override;
 
 	UFUNCTION(BlueprintCallable, Category = "Stats")
-	void ReduceHealth(float Amount);
+	void ReduceHealth(float Amount, AActor* Opponent);
 
 	UFUNCTION(BlueprintCallable, Category = "Stats")
 	void ReduceStamina(float Amount);

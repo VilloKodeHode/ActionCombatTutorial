@@ -13,29 +13,31 @@ class ACTIONCOMBATTUTORIAL_API AMainCharacter : public ACharacter, public IMainP
 {
 	GENERATED_BODY()
 
+	UPROPERTY(EditAnywhere, Category = "Player Death")
+	UAnimMontage *DeathAnimMontage;
+
 public:
 	// Sets default values for this character's properties
 	AMainCharacter();
 
 	// UPROPERTY(BlueprintReadWrite, EditAnywhere, Category = "Stats")
-	UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category="Components", meta=(AllowPrivateAccess="true"))
-	class UStatsComponent* StatsComp;
+	UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category = "Components", meta = (AllowPrivateAccess = "true"))
+	class UStatsComponent *StatsComp;
 
+	UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category = "Components", meta = (AllowPrivateAccess = "true"))
+	class ULockonComponent *LockonComp;
 
-UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category="Components", meta=(AllowPrivateAccess="true"))
-	class ULockonComponent* LockonComp;
+	UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category = "Components", meta = (AllowPrivateAccess = "true"))
+	class UTraceComponent *TraceComp;
 
-UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category="Components", meta=(AllowPrivateAccess="true"))
-	class UTraceComponent* TraceComp;
+	UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category = "Components", meta = (AllowPrivateAccess = "true"))
+	class UCombatComponent *CombatComp;
 
-UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category="Components", meta=(AllowPrivateAccess="true"))
-	class UCombatComponent* CombatComp;
+	UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category = "Components", meta = (AllowPrivateAccess = "true"))
+	class UBlockComponent *BlockComp;
 
-UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category="Components", meta=(AllowPrivateAccess="true"))
-	class UBlockComponent* BlockComp;
-
-UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category="Components", meta=(AllowPrivateAccess="true"))
-	class UPlayerActionsComponent* PlayerActionsComp;
+	UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category = "Components", meta = (AllowPrivateAccess = "true"))
+	class UPlayerActionsComponent *PlayerActionsComp;
 
 protected:
 	// Called when the game starts or when spawned
@@ -55,5 +57,16 @@ public:
 
 	virtual bool HasEnoughStamina(float Cost) override;
 
+	UFUNCTION(BlueprintCallable, Category = "Player Death")
+	void HandleDeath();
+
+	virtual void EndLockonWithActor(AActor* ActorRef) override;
 	// virtual void DrainStamina(float Cost) override;
+
+	virtual bool CanTakeDamage(AActor* Opponent) override;
 };
+
+
+
+
+

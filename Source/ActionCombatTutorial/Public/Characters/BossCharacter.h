@@ -15,32 +15,38 @@ class ACTIONCOMBATTUTORIAL_API ABossCharacter : public ACharacter, public IEnemy
 	GENERATED_BODY()
 
 	UPROPERTY(EditAnywhere, Category = "Enemy State")
-	TEnumAsByte<EEnemyState> InitialState; 
+	TEnumAsByte<EEnemyState> InitialState;
 
-	class UBlackboardComponent* BlackboardComp;
+	class UBlackboardComponent *BlackboardComp;
+
+	UPROPERTY(EditAnywhere, Category = "Enemy Death")
+	UAnimMontage* DeathAnim;
+	
+	class AAIController* ControllerRef;
 
 public:
 	// Sets default values for this character's properties
 	ABossCharacter();
 
 	UPROPERTY(BlueprintReadWrite, EditAnywhere, Category = "Stats")
-	class UStatsComponent* StatsComp;
+	class UStatsComponent *StatsComp;
 
 	UPROPERTY(BlueprintReadWrite, EditAnywhere, Category = "Combat")
-	class UCombatComponent* CombatComp;
+	class UCombatComponent *CombatComp;
+
 protected:
 	// Called when the game starts or when spawned
 	virtual void BeginPlay() override;
 
-public:	
+public:
 	// Called every frame
 	virtual void Tick(float DeltaTime) override;
 
 	// Called to bind functionality to input
-	virtual void SetupPlayerInputComponent(class UInputComponent* PlayerInputComponent) override;
+	virtual void SetupPlayerInputComponent(class UInputComponent *PlayerInputComponent) override;
 
 	UFUNCTION(BlueprintCallable, Category = "Enemy")
-	void DetectPawn(APawn* DetectedPawn, APawn* PawnToDetect);
+	void DetectPawn(APawn *DetectedPawn, APawn *PawnToDetect);
 
 	virtual float GetDamage() override;
 
@@ -49,6 +55,15 @@ public:
 	virtual float GetAnimDuration() override;
 
 	virtual float GetMeleeRange() override;
+
+	UFUNCTION()
+	void HandlePlayerDeath();
+
+	UFUNCTION(BlueprintCallable, Category = "Enemy Death")
+	void HandleDeath();
+
+	UFUNCTION()
+	void FinishDeathAnim();
 };
 
 
