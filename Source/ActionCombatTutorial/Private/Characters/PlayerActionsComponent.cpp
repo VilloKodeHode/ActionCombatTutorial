@@ -4,6 +4,7 @@
 #include "GameFramework/Character.h"
 #include "Interfaces/MainPlayer.h"
 #include "GameFramework/CharacterMovementComponent.h"
+#include "Kismet/KismetMathLibrary.h"
 #include "Kismet/GameplayStatics.h"
 
 // Sets default values for this component's properties
@@ -31,7 +32,8 @@ void UPlayerActionsComponent::BeginPlay()
 }
 
 // Called every frame
-void UPlayerActionsComponent::TickComponent(float DeltaTime, ELevelTick TickType, FActorComponentTickFunction *ThisTickFunction)
+void UPlayerActionsComponent::TickComponent(float DeltaTime, ELevelTick TickType,
+                                            FActorComponentTickFunction* ThisTickFunction)
 {
 	Super::TickComponent(DeltaTime, TickType, ThisTickFunction);
 
@@ -40,8 +42,6 @@ void UPlayerActionsComponent::TickComponent(float DeltaTime, ELevelTick TickType
 
 void UPlayerActionsComponent::Sprint()
 {
-
-	
 	// Return early if the character is not moving
 	if (MovementComp->Velocity.Equals(FVector::ZeroVector, 1.0f))
 	// if (MovementComp->Velocity.IsNearlyZero(1.0f))
@@ -50,7 +50,7 @@ void UPlayerActionsComponent::Sprint()
 	}
 
 	// const float AdjustedCost = SprintCost * UGameplayStatics::GetWorldDeltaSeconds(this);
-const float AdjustedCost = SprintCost * GetWorld()->DeltaTimeSeconds;
+	const float AdjustedCost = SprintCost * GetWorld()->DeltaTimeSeconds;
 
 
 	// Check if the player has enough stamina to sprint
@@ -59,17 +59,51 @@ const float AdjustedCost = SprintCost * GetWorld()->DeltaTimeSeconds;
 		MovementComp->MaxWalkSpeed = SprintSpeed;
 		OnSprintDelegate.Broadcast(AdjustedCost);
 	}
-	else {
+	else
+	{
 		Walk(); // If not enough stamina, switch to walking
 	}
 	// IPlayerRef->DrainStamina(AdjustedCost);
 
-// UE_LOG(LogTemp, Warning, TEXT("Sprinting with cost: %f"), AdjustedCost);
-
-
+	// UE_LOG(LogTemp, Warning, TEXT("Sprinting with cost: %f"), AdjustedCost);
 }
 
 void UPlayerActionsComponent::Walk()
 {
 	MovementComp->MaxWalkSpeed = WalkSpeed;
+}
+
+void UPlayerActionsComponent::Roll()
+{
+	if (bIsRollActive || !IPlayerRef->HasEnoughStamina(RollCost))
+		return;
+
+	bIsRollActive = true;
+
+	OnRollDelegate.Broadcast(RollCost);
+
+	FVector Direction{
+		CharacterRef->GetCharacterMovement()->Velocity.Length() < 1
+			? CharacterRef->GetActorForwardVector()
+			: CharacterRef->GetLastMovementInputVector()
+	};
+
+	FRotator NewRotation{UKismetMathLibrary::MakeRotFromX(Direction)};
+
+	CharacterRef->SetActorRotation(NewRotation);
+	float Duration {CharacterRef->PlayAnimMontage(RollAnimation)};
+	FTimerHandle RollTimerHandle;
+
+	CharacterRef->GetWorldTimerManager().SetTimer(
+		RollTimerHandle,
+		this,
+		&UPlayerActionsComponent::FinishRollAnim,
+		Duration,
+		false);
+	
+}
+
+void UPlayerActionsComponent::FinishRollAnim()
+{
+	bIsRollActive = false;
 }

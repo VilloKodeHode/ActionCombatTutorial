@@ -6,14 +6,15 @@
 #include "Components/ActorComponent.h"
 #include "BlockComponent.generated.h"
 
-/*DECLARE_DYNAMIC_MULTICAST_SPARSE_DELEGATE_OneParam(
+DECLARE_DYNAMIC_MULTICAST_SPARSE_DELEGATE_OneParam(
 	FOnBlockSignature,
-	UBlockComponent, OnBlockDelegate,
+	UBlockComponent,
+	OnBlockDelegate,
 	float, Cost
-); */
+);
 
 
-UCLASS( ClassGroup=(Custom), meta=(BlueprintSpawnableComponent) )
+UCLASS(ClassGroup=(Custom), meta=(BlueprintSpawnableComponent))
 class ACTIONCOMBATTUTORIAL_API UBlockComponent : public UActorComponent
 {
 	GENERATED_BODY()
@@ -21,19 +22,24 @@ class ACTIONCOMBATTUTORIAL_API UBlockComponent : public UActorComponent
 	UPROPERTY(EditAnywhere, Category = "Block")
 	float StaminaCost{10.0f};
 
-public:	
+	UPROPERTY(EditAnywhere, Category = "Block")
+	UAnimMontage* BlockAnimMontage;
+
+public:
 	// Sets default values for this component's properties
 	UBlockComponent();
+
+	UPROPERTY(BlueprintAssignable, Category = "Block")
+	FOnBlockSignature OnBlockDelegate;
 
 protected:
 	// Called when the game starts
 	virtual void BeginPlay() override;
 
-public:	
+public:
 	// Called every frame
-	virtual void TickComponent(float DeltaTime, ELevelTick TickType, FActorComponentTickFunction* ThisTickFunction) override;
+	virtual void TickComponent(float DeltaTime, ELevelTick TickType,
+	                           FActorComponentTickFunction* ThisTickFunction) override;
 
 	bool Check(AActor* Opponent);
-		
 };
-

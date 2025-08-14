@@ -47,7 +47,7 @@ void AMainCharacter::Tick(float DeltaTime)
 }
 
 // Called to bind functionality to input
-void AMainCharacter::SetupPlayerInputComponent(UInputComponent *PlayerInputComponent)
+void AMainCharacter::SetupPlayerInputComponent(UInputComponent* PlayerInputComponent)
 {
 	Super::SetupPlayerInputComponent(PlayerInputComponent);
 }
@@ -69,7 +69,7 @@ void AMainCharacter::HandleDeath()
 	DisableInput(GetController<APlayerController>());
 }
 
-void AMainCharacter::EndLockonWithActor(AActor *ActorRef)
+void AMainCharacter::EndLockonWithActor(AActor* ActorRef)
 {
 	if (LockonComp->CurrentTargetActor != ActorRef)
 		return;
@@ -85,6 +85,11 @@ bool AMainCharacter::CanTakeDamage(AActor* Opponent)
 	}
 
 	return true;
+}
+
+void AMainCharacter::PlayHurtAnim()
+{
+	PlayAnimMontage(HurtAnimMontage);
 }
 
 // void AMainCharacter::DrainStamina(float Cost)

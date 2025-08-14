@@ -1,0 +1,24 @@
+# ================================
+# UE5.6 Build Helper Script
+# ================================
+
+function BuildProject {
+    param(
+        [string]$Config = "Development",      # Build config: Development, DebugGame, Shipping
+        [string]$Target = "UnrealEditor"       # Target: UnrealEditor, ActionCombatTutorial, ActionCombatTutorialEditor
+    )
+
+    # Path to your Unreal Engine 5.6 install
+    $UEPath = "C:\Program Files\Epic Games\UE_5.6"
+
+    # Path to your .uproject file
+    $ProjectPath = "C:\Game Development\Unreal Engine\ActionCombatTutorial\ActionCombatTutorial.uproject"
+
+    # Run UnrealBuildTool via the provided batch file
+    & "$UEPath\Engine\Build\BatchFiles\Build.bat" $Target Win64 $Config `
+        -Project="$ProjectPath" -WaitMutex -NoHotReload
+}
+
+# Example usage:
+# BuildProject                  # builds UnrealEditor in Development mode
+# BuildProject Shipping MyGame  # builds game target in Shipping mode
